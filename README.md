@@ -48,10 +48,6 @@ The matching engine operates on a standard Order Book model but adapted for Cred
 - **MatchingEngine**: Executes the matching logic (Rate crossing).
 - **Settlement**: (Planned) Generates Solana instructions for atomic swap/locking of collateral.
 
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
-
 ## 📄 License
 
 This project is licensed under the [Apache 2.0](LICENSE) license.
